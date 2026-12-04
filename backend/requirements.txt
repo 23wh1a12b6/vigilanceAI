@@ -1,0 +1,9 @@
+fastapi==0.162.0
+httpx==0.28.1
+python-dotenv==1.2.4
+opencv-python-headless==4.14.0.94
+Pillow==13.0.0
+python-multipart==0.0.32
+ultralytics==8.4.190
+onnxruntime==1.31.1
+uvicorn[standard]==0.54.0

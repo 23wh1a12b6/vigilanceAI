@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.mov
+*.mkv
