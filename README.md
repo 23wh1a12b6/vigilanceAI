@@ -14,16 +14,7 @@ Traditional CCTV surveillance depends heavily on people continuously watching mu
 - Generate alerts and maintain incident records for monitoring and review.
 - Develop an intelligent surveillance workflow with real-time video processing.
 
-;; ## Key Modules
 
-;; | Module | Purpose | Current status |
-;; |---|---|---|
-;; | Weapon detection | Detect weapon classes in video frames | Partially completed: initial model integration; accuracy improvements are under development |
-;; | Person detection and tracking | Detect people and maintain tracking across frames | Partially completed: initial detection and tracking setup; tracking reliability is under development |
-;; | Facial-expression recognition | Analyze facial expressions | Pending: model not yet loaded; integration is under development |
-;; | Staff verification | Identify authorized staff | Pending: verification model not yet loaded; integration is under development |
-;; | Threat analysis | Analyze suspicious activity | Partially completed: initial analysis pipeline; suspicious-activity analysis is under development |
-;; | Alerts and incident logging | Present alerts and maintain incident records | Partially completed: initial interface setup; automated alerts and incident storage are under development |
 
 
 
